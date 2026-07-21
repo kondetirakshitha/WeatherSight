@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WeatherSight</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div>
+            <img src="images/app name.jpg" alt="Weather-Sight" class="logo">
+            <div class="time">
+                <p class="time">Time:</p>
+                <p class="time" id="time">00:00</p>
+            </div>
+        </div>
+    </header>
+    <main>
+        <div class="details">
+        <div>
+            <input type="text" placeholder="Enter city name">
+            <button type="button" class="btn"> 
+            <img src="images/search.jpg" alt="Search" class="search">
+            </button>
+        </div>
+
+        <p id="loading" style="display:none;">Searching...</p>
+
+        <div>
+            <p id="info"> Details:</p>
+            <p id="weather"><img src="images/weather.jpg" class="icons"> Weather: </p>
+            <p id="tempMin"><img src="images/temp min.jpg" class="icons"> Temp min: </p>
+            <p id="tempMax"><img src="images/temp max.jpg" class="icons"> Temp max: </p>
+            <p id="humidity"><img src="images/humi.jpg" class="icons"> Humidity: </p>
+            <p id="windSpeed"><img src="images/wind.jpg" class="icons"> Wind Speed: </p>
+        </div>
+        </div>
+        <div class="type">
+            <div>
+                <p id="temp"></p>
+                <div>
+                    <p id="location"></p>
+                </div>
+            </div>
+        </div>
+    </main>
+    <script src="weather.js"></script>
+</body>
+</html>
