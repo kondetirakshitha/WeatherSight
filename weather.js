@@ -49,7 +49,7 @@ document.querySelector('.details input[type="text"]').addEventListener("keydown"
     }
 });
 
-const apiKey="b256544ec93f6a118d0f30880892ab76";
+const apiKey= "YOUR_API_KEY_HERE";;
 const apiUrl = "https://api.openweathermap.org/data/2.5/weather?";
 
 async function checkWeather(city){
